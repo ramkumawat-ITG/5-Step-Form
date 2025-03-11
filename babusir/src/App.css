@@ -1,0 +1,602 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: system-ui;
+}
+input {
+  padding: 10px 13px;
+  width: 95%;
+  font-size: 15.8px;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  box-shadow: 0px 0px 2px 0px;
+}
+.nameDiv {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  margin-top: 27px;
+  position: relative;
+}
+div#root {
+  padding: 8px;
+  margin: auto;
+  max-width: 1351px;
+}
+input:hover{
+box-shadow: 0px 0px 0px 1px black;
+}
+label {
+  width: 47%;
+  font-family: system-ui;
+
+ 
+}
+p.pCenter {
+  text-align: center;
+  font-weight: 400;
+  font-size: 17px;
+  font-family: system-ui;
+  color: gray;
+  margin-top: 0px;
+}
+label p {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #222222;
+  font-weight: 500;
+  font-family: system-ui;
+}
+
+
+.nameDiv .design {
+  position: absolute;
+  top: -2px;
+}
+.border.setinput {
+  width: 45%;
+  height: 45px;
+  position: relative;
+  top: -47px;
+  left: 16px;
+  padding: 0px 8px;
+  border-radius: 5px;
+}
+button.mypyaribtn {
+  border: 1px solid gray;
+  margin-top: 19px;
+}
+button:hover {
+  border-color: #646cff !important;
+}
+.doublediv {
+  display: flex;
+  align-items: baseline;
+  gap: 23px;
+}
+
+.doublediv a {
+  color: blue;
+  font-weight: 400;
+  text-decoration: underline;
+}
+h3.gender {
+  margin-top: 20px;
+}
+input.border.radio {
+  width: 100%;
+  box-shadow: 0px 0px 0px 0px;
+}
+.nameDiv.margin0 {
+  margin: 0px !important;
+}
+.divflexcolo {
+  display: flex;
+  gap: 21px;
+}
+p.error.password.personal {
+  right: 124px;
+}
+
+/* .input input:focus + .labels {
+  padding: 3px;
+  top: -10px;
+  font-size: 12px;
+  color: #3f51b5;
+  background: white;
+} */
+
+
+
+input[type="file"] {
+  font-size: 16px;
+}
+button.btn1 {
+  padding: 9px 20px;
+  border: none;
+  box-shadow: 0px 0px 0px 1px #3f51b5;
+  color: black;
+  font-size: 14.5px;
+  font-weight: 600;
+  border-radius: 5px;
+}
+button.btn2 {
+  padding: 11px 20px;
+  border: none;
+  background-color: #3f51b5;
+  color: white;
+  font-size: 14.5px;
+  font-weight: 600;
+  border-radius: 5px;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 31px;
+}
+button{
+  text-transform: uppercase;
+}
+input#skills {
+  width: 81%;
+}
+.displayform {
+  display: flex;
+  flex-wrap: wrap;
+}
+.nameDiv img {
+  display: none;
+}
+form {
+  position: relative;
+  width: 780px;
+  line-height: 2;
+}
+.heading {
+  text-align: center;
+  padding: 8px;
+  border: 1px solid;
+  color: black;
+  border-radius: 5px;
+}
+.heading h2 {
+  color: black;
+  font-weight: 600;
+  font-family: system-ui;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+nav ul {
+  display: flex;
+  justify-content: space-between;
+}
+ul ol a {
+  color: gray;
+  text-decoration: none;
+  font-size: 14.5px;
+  font-family: system-ui;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+nav {
+  padding: 10px 30px;
+}
+text.MuiStepIcon-text {
+  color: white;
+  fill: white;
+  font-size: 13px;
+}
+svg.MuiSvgIcon-root.MuiStepIcon-root.MuiStepIcon-active {
+  width: 23px;
+  fill: gray;
+}
+.activeClass svg.MuiSvgIcon-root.MuiStepIcon-root.MuiStepIcon-active{
+  fill:#3f51b5
+}
+.activeClass span{
+color: black;
+}
+button.b2 {
+  padding: 10px 17px;
+  background-color: #f50057;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: system-ui;
+  font-size: 14px;
+}
+h3.center {
+  text-align: center;
+}
+button.b1 {
+  padding: 10px 17px;
+  background-color: white;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  color: black;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: system-ui;
+  font-size: 14px;
+}
+form {
+  position: relative;
+}
+.butts {
+  position: absolute;
+  left: 335px;
+  bottom: 16px;
+}
+#mybtn {
+
+  padding: 12px 34px;
+  background-color: black;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+}
+label.heloosss {
+  position: relative;
+  bottom: 96px;
+}
+button#educationB {
+  padding: 10px 20px;
+  background-color: #f50057;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+}
+button#skillsB {
+  padding: 10px 20px;
+  background-color: #f50057;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px; 
+}
+#MiniB {
+
+  padding: 10px 20px;
+  background-color: #f50057;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+}
+#socila{
+  padding: 10px 20px;
+  background-color: #f50057;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+}
+h2.center {
+  text-align: center;
+  font-weight: 500;
+  font-family: system-ui;
+  color: #262626;
+  font-size: 30px;
+}
+
+.flexName {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin: 10px;
+}
+.profiledata {
+  display: flex;
+  margin: 28px 0px;
+  padding-left: 25px;
+  padding-bottom: 25px;
+}
+.flexName h2 {
+  font-weight: 400;
+  font-size: 33px;
+  color: #141414;
+}
+.writingprofile p {
+  font-size: 17px;
+}
+.skills h3 {
+  font-weight: 500;
+  font-size: 25px;
+}
+.profiledata h3 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #222222;
+  width: 135px;
+  border-bottom: 1px solid #e9e9e9;
+}
+.flexColom {
+  flex-direction: column;
+  justify-content: center;
+  align-items: baseline;
+  padding-left: 286px;
+  position: relative;
+  bottom: 20px;
+}
+.overallcontainer {
+  width: 680px;
+  margin: auto;
+  padding-top: 18px;
+  position: relative;
+}
+.buttonslast {
+  text-align: center;
+  line-height: 2.6;
+}
+button.reset {
+  padding: 6px 15px;
+  border: none;
+  background: white;
+  font-size: 15px;
+  font-weight: 500;
+  color: #242424;
+  border: 4px solid blue;
+}
+button.printb {
+  padding: 9px 20px;
+  background-color: #f50057;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: system-ui;
+  font-size: 14px;
+}
+.innerwritingdiv {
+  padding-top: 12px;
+  box-shadow: 0px 2px 0px 1px #e9e9e9;
+}
+p.paddingp {
+  padding-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+textarea.border {
+  padding: 4px;
+  font-size: 16px;
+}
+.pleft {
+  padding-left: 10px;
+  line-height: 1.5;
+}
+h4.sholls {
+  font-size: 19px;
+  font-weight: 500;
+  color: #202020;
+  padding-top: 10px;
+}
+.pleft h5 {
+  font-weight: 400;
+  font-size: 14.4px;
+}
+img#myimgae {
+  position: relative;
+  top: 11px;
+  right: 1px;
+  width: 100%;
+}
+.flexprofile {
+  flex-direction: column;
+}
+.image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.skills {
+  position: relative;
+  top: 59px;
+  left: 20px;
+}
+img.myfirsthiiden {
+  display: none;
+}
+h3.with {
+  width: 732px;
+}
+button.kala {
+  background: #f50057;
+  border: none;
+  cursor: pointer;
+  height: 24px;
+  border-radius: 10px;
+}
+form.myForm button {
+  margin-top: 24px;
+  background: aquamarine;
+}
+form.myForm h3 {
+  text-align: center;
+}
+select.border {
+  border-radius: 5px;
+  padding: 0px 5px;
+}
+
+.inerbtn {
+  position: absolute;
+  right: 23px;
+  bottom: 3px;
+  display: flex;
+  gap: 14px;
+}
+p.error.email {
+  position: absolute;
+  top: 37px;
+  color: red;
+}
+p.error.password {
+  position: absolute;
+  right: 195px;
+  color: red;
+  top: 36px;
+}
+.outerdiv {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  text-align: center;
+}
+p.error.image {
+  position: absolute;
+  top: 20px;
+  color: red;
+}
+p.error.hobby {
+  position: absolute;
+  right: 163px;
+  top: 117px;
+  color: red;
+}
+p.error.email.gender {
+  top: 53px;
+}
+
+p.error.kakcha {
+  position: absolute;
+  right: 258px;
+  top: -7px;
+  color: red;
+}
+p.positon {
+  position: absolute;
+  bottom: 41px;
+}
+
+.hobies input {
+  width: 13%;
+  border: none !important;
+  box-shadow: 0px 0px 0px 0px !important;
+}
+.hobies {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+  left: 290px;
+  top: -37px;
+}
+select.border.heighg {
+  height: 48px;
+}
+@media screen and (max-width: 1150px) {
+  #mybtn {
+    left: 43%;
+}
+h3.with {
+  width: 450px;
+}
+.overallcontainer {
+  width: 98%;
+}
+
+.flexprofile {
+  width: 510px;
+}
+}
+@media screen and (max-width: 960px) {
+  .nameDiv {
+    width: 95%;
+    flex-direction: column;
+}
+.border.setinput {
+  width: 100%;
+  height: 45px;
+
+  top: 15px;
+  left: 0px;
+
+}
+
+#mybtn {
+  top: 544px;
+  left: 62%;
+}
+h3.with {
+  width: 250px;
+}
+}
+@media screen and (max-width: 810px) {
+  form {
+    width: 498px;
+}
+}
+@media screen and (max-width: 700px) {
+  #mybtn {
+    left: 64%;
+}
+h3.with {
+  width: 100px;
+}
+.flexColom {
+
+  padding-left: 239px;
+
+}
+.flexprofile {
+  gap: 10px;
+}
+}
+@media screen and (max-width: 600px) {
+  #mybtn {
+    left: 63%;
+    top: 546px;
+}  
+.heading {
+
+  padding: 10px;
+
+}        
+form {
+  width: 300px;
+}
+.flexColom {
+
+  padding-left: 200px;
+
+}
+.flexprofile {
+  gap: 24px;
+  width: 350px;
+}
+
+
+}
+
+@media screen and (max-width: 400px) {
+
+.flexprofile {
+  width: 240px;
+}
+input {
+  
+  width: 86%;
+
+}
+
+}
